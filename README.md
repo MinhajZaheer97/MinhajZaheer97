@@ -90,9 +90,9 @@ const MinhajZaheer = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=MinhajZaheer97&show_icons=true&theme=nord&border_color=a855f7&title_color=a855f7&icon_color=a855f7&text_color=e9d5ff&bg_color=0d0d1a&hide_border=false&count_private=true" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=MinhajZaheer97&show_icons=true&theme=midnight-purple&border_color=a855f7&title_color=a855f7&icon_color=c084fc&count_private=true&rank_icon=github&cache_seconds=1800" height="165"/>
 &nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MinhajZaheer97&layout=compact&theme=nord&border_color=a855f7&title_color=a855f7&text_color=e9d5ff&bg_color=0d0d1a&hide_border=false" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MinhajZaheer97&layout=compact&theme=midnight-purple&border_color=a855f7&title_color=a855f7&cache_seconds=1800" height="165"/>
 
 </div>
 
@@ -112,7 +112,7 @@ const MinhajZaheer = {
 
 <div align="center">
 
-[![Trophy](https://github-profile-trophy.vercel.app/?username=MinhajZaheer97&theme=nord&no-frame=true&no-bg=true&column=7&margin-w=8)](https://github.com/ryo-ma/github-profile-trophy)
+[![Trophy](https://github-profile-trophy.vercel.app/?username=MinhajZaheer97&theme=onedark&no-frame=true&no-bg=true&column=6&margin-w=10&margin-h=10)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
